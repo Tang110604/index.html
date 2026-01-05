@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>เลือกอารมณ์ เลือกเพลง</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        button {
+            font-size: 18px;
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>วันนี้คุณรู้สึกยังไง?</h1>
+
+    <button onclick="playSong('happy')">😊 มีความสุข</button>https://www.youtube.com/watch?v=Gy-MZjiFv2M&list=RDFbrH6dDPERI&index=4
+    <button onclick="playSong('sad')">😢 เศร้า</button>https://www.youtube.com/watch?v=FbrH6dDPERI&list=RDFbrH6dDPERI&start_radio=1
+    <button onclick="playSong('relax')">😌 ผ่อนคลาย</button>https://www.youtube.com/watch?v=puFt8Otb3Ao&list=RDFbrH6dDPERI&index=7
+
+    <br><br>
+    <audio id="music" controls></audio>
+
+    <script>
+        function playSong(mood) {
+            const music = document.getElementById("music");
+
+            if (mood === "happy") {
+                music.src = "happy.mp3";
+            } else if (mood === "sad") {
+                music.src = "sad.mp3";
+            } else if (mood === "relax") {
+                music.src = "relax.mp3";
+            }
+
+            music.play();
+        }
+    </script>
+
+</body>
+</html>
